@@ -20,8 +20,8 @@ const SCRIPT: { cmd: string; ok: string; note?: string }[] = [
     note: "// в реальном роутере здесь может быть красное «no such command» — это норма",
   },
   {
-    cmd: "ip host xsts.auth.xboxlive.com 164.90.228.248",
-    ok: 'added static record for "xsts.auth.xboxlive.com", address 164.90.228.248',
+    cmd: "ip host xsts.auth.xboxlive.com 92.61.65.167",
+    ok: 'added static record for "xsts.auth.xboxlive.com", address 92.61.65.167',
   },
   {
     cmd: "system configuration save",

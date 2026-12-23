@@ -212,10 +212,10 @@ export function StepsSection() {
             title="Добавьте статическую запись"
             desc="Пропишите адрес сервиса авторизации Xbox Live напрямую. Вставьте команду и снова нажмите «Отправить запрос»."
           >
-            <CommandCard command="ip host xsts.auth.xboxlive.com 164.90.228.248" />
+            <CommandCard command="ip host xsts.auth.xboxlive.com 92.61.65.167" />
             <ResponseBlock
               tone="ok"
-              text='added static record for "xsts.auth.xboxlive.com", address 164.90.228.248'
+              text='added static record for "xsts.auth.xboxlive.com", address 92.61.65.167'
               caption="Роутер подтвердил: статическая запись добавлена. Осталось её сохранить."
             />
           </Step>

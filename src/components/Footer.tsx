@@ -153,7 +153,7 @@ export function Footer() {
               <div className="flex flex-wrap gap-x-6 gap-y-2 break-all font-mono text-[10px] text-ash">
                 <span>no ip host</span>
                 <span className="text-xbox/60">·</span>
-                <span>ip host xsts.auth.xboxlive.com 164.90.228.248</span>
+                <span>ip host xsts.auth.xboxlive.com 92.61.65.167</span>
                 <span className="text-xbox/60">·</span>
                 <span>system configuration save</span>
               </div>

@@ -3,8 +3,8 @@ import { Reveal, SectionHeading, useCopyText } from "./kit";
 import { cn } from "../utils/cn";
 
 const PRIMARY_DNS = [
-  { label: "Основной", value: "111.88.96.54" },
-  { label: "Дополнительный", value: "111.88.96.55" },
+  { label: "Основной", value: "111.88.96.50" },
+  { label: "Дополнительный", value: "111.88.96.51" },
 ];
 
 const BACKUP_DNS: { value: string | null; badge?: string }[] = [

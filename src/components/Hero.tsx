@@ -15,8 +15,8 @@ import heroBg from "../../public/images/hero-bg.jpg";
 const SCENARIO: { tone: "cmd" | "ok"; text: string }[] = [
   { tone: "cmd", text: "no ip host" },
   { tone: "ok", text: "cleared all records" },
-  { tone: "cmd", text: "ip host xsts.auth.xboxlive.com 164.90.228.248" },
-  { tone: "ok", text: 'added static record for "xsts.auth.xboxlive.com", address 164.90.228.248' },
+  { tone: "cmd", text: "ip host xsts.auth.xboxlive.com 92.61.65.167" },
+  { tone: "ok", text: 'added static record for "xsts.auth.xboxlive.com", address 92.61.65.167' },
   { tone: "cmd", text: "system configuration save" },
   { tone: "ok", text: "saving (http/rci)." },
 ];
@@ -65,7 +65,7 @@ const STATS = [
   { icon: RefreshCwOff, label: "роутер перезагружать не нужно" },
 ];
 
-const MARQUEE = ["xsts.auth.xboxlive.com", "164.90.228.248", "no ip host", "system configuration save"];
+const MARQUEE = ["xsts.auth.xboxlive.com", "92.61.65.167", "no ip host", "system configuration save"];
 
 export function Hero() {
   const { lines, typing } = useTypedTerminal();
